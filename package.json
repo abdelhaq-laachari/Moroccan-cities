@@ -2,9 +2,19 @@
   "name": "list-of-moroccan-cities",
   "version": "1.0.3",
   "description": "This package contains all Moroccan cities and regions.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "data/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node src/index.js"
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
   },
   "repository": {
     "type": "git",
@@ -13,7 +23,7 @@
   "keywords": [
     "Morocco",
     "cities",
-    "javaScript",
+    "javascript",
     "youcode",
     "Robert Noyce"
   ],
@@ -23,7 +33,17 @@
     "url": "https://github.com/abdelhaq-laachari/Moroccan-cities/issues"
   },
   "homepage": "https://github.com/abdelhaq-laachari/Moroccan-cities#readme",
-  "dependencies": {
-    "write-json": "^3.0.1"
+  "devDependencies": {
+    "jest": "^30.2.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "index.js"
+    ],
+    "coveragePathIgnorePatterns": [
+      "/node_modules/",
+      "/data/"
+    ]
   }
 }
