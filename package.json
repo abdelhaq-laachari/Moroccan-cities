@@ -3,10 +3,8 @@
   "version": "1.0.3",
   "description": "This package contains all Moroccan cities and regions.",
   "main": "index.js",
-  "types": "index.d.ts",
   "files": [
     "index.js",
-    "index.d.ts",
     "data/",
     "README.md",
     "LICENSE"
